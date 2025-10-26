@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./assets/styles/style.css">
+
+    <title>Verde Ação</title>
+</head>
+<body>
+    <header>
+        <div class="box-header">
+            <h1>Verde Ação</h1>
+
+            <p>
+                Ser voluntário na Verde Ação é plantar esperança e colher transformação. Juntos, cuidamos do planeta e inspiramos mudanças reais!
+            </p>
+
+            <a href="#cadastro">
+                <button> Quero ser voluntário </button>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="cards">
+            <article class="card">
+                <img src="./assets/img/cards/card-1.png" alt="Girassol">
+                <h3>Plantio de mudas</h3>
+                <p>Cada muda plantada ajuda a restaurar o meio ambiente</p>
+                <button>Ver mais</button>
+            </article>
+            <article class="card">
+                <img src="./assets/img/cards/card-2.png" alt="Crianças com placas referentes a reciclagem">
+                <h3>Educação Ambiental</h3>
+                <p>Promove oficinas e rodas de conversas</p>
+                <button>Ver mais</button>
+            </article>
+            <article class="card">
+                <img src="./assets/img/cards/card-3.png" alt="Mãos segurando terra com uma muda">
+                <h3>Cuidados</h3>
+                <p>Ajude a manter areas preservadas</p>
+                <button>Ver mais</button>
+            </article>
+            <article class="card">
+                <img src="./assets/img/cards/card-4.png" alt="Floresta vista de cima">
+                <h3>Mapeamento</h3>
+                <p>Indentifique areas que precisam de mapeamento</p>
+                <button>Ver mais</button>
+            </article>
+        </section>
+
+        <section id="cadastro" class="form-container">
+            <form action="">
+                <h2>Cadastre-se como voluntário</h2>
+                <p>Faça parte de ações que transformam o mundo. Com pequenas atitudes, você pode gerar grandes impactos na natureza e na comunidade.</p>
+
+                <input type="text" id="name" name="name" placeholder="Nome" required>
+
+                <input type="email" id="email" name="email" placeholder="E-mail" required>
+
+                <input type="text" id="city" name="city" placeholder="Cidade" required>
+
+                <select id="interest" name="interest" required>
+                    <option value="">Selecione atividade</option>
+                    <option value="plantio">Plantio de mudas</option>
+                    <option value="educacao">Educação Ambiental</option>
+                    <option value="cuidados">Cuidados</option>
+                    <option value="mapeamento">Mapeamento</option>
+                </select>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Verde Ação. Todos os direitos reservados </p>
+    </footer>
+</body>
+</html>
