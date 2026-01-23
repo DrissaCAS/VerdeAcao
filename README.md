@@ -16,4 +16,4 @@ Este projeto faz parte do Módulo 1 da Formação Empower Fullstack da Vai Na We
 - Aprimorar o design e o estilo utilizando SASS/CSS
 
 ## 🌐 Deploy
-🔗 Acesse aqui: [Projeto Verde Ação](drissacas.github.io/VerdeAcao/)
+🔗 Acesse aqui: [Projeto Verde Ação](https://drissacas.github.io/projeto-verde-acao/)
